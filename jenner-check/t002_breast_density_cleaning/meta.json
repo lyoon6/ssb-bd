@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_breast_density_cleaning",
+  "source_file": "02_BD_setup.sas",
+  "source_blob_sha": "64de1935a643cab85486d5f1569b0f68b4be862d",
+  "source_commit": "a535d2d3f67e948802e21afd7d6384ad23baad36",
+  "notes": "Breast-density cleaning logic from sections 2-3 of 02_BD_setup.sas: tanner-stage review, menarche/follow-up date math, per-side missing-data flags, and the left/right DXA averaging into avg_aFGV / avg_perFGV / avg_TotVol. The original imports two external Stata (.dta) extracts (a DXA visit file and a birthdays file) not present in the repo; this bundle starts from a small inline bd2 sample with the same columns, picking up right after the original's own 'merge bd (in=a) birthday2' step. Logic unmodified; one row (all three DXA measurements missing) is correctly dropped by the script's own delete rule, exercising both branches."
+}

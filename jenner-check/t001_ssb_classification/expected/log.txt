@@ -1,0 +1,46 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA dietfile1
+
+NOTE: Processing inline DATALINES (12 lines)
+
+NOTE: Read 12 rows from DATALINES.
+NOTE: Wrote dietfile1 (12 rows, 8 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+NOTE: DATA SSBs
+
+
+NOTE: Read 12 rows from dietfile1.
+NOTE: Wrote SSBs (12 rows, 26 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC CONTENTS data=SSBs
+
+NOTE: PROC CONTENTS completed: 12 observations, 26 variables
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+NOTE: PROC SORT data=SSBs
+
+NOTE: Read 12 rows from SSBs.
+NOTE: Wrote SSBs (12 rows, 26 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC MEANS
+NOTE: Output dataset avgSSBperDAY has 6 observations and 23 variables.
+NOTE: PROC MEANS statement used.
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+NOTE: DATA avgSSBperDAY
+
+
+NOTE: Read 6 rows from avgSSBperDAY.
+NOTE: Wrote avgSSBperDAY (6 rows, 25 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=avgSSBperDAY
+
+NOTE: PROC PRINT completed: 6 observations printed, 25 variables

@@ -1,0 +1,16 @@
+{
+  "_captured_at": "2026-08-17T11:45:00Z",
+  "_captured_run_id": "r_a4de05a4874f4ed185a6a9a9fa940c39",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote dietBDperGIRL3 (10 rows, 9 columns).",
+    "NOTE: PROC GENMOD using R wrapper",
+    "NOTE: Response Variable: AVG_AFGV",
+    "NOTE: Distribution: NORMAL",
+    "NOTE: Link Function: IDENTITY",
+    "NOTE:   Model fitted successfully with 10 observations"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

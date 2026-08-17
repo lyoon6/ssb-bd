@@ -1,0 +1,7 @@
+{
+  "bundle": "t007_npar1way_ssb_quartile",
+  "source_file": "05_BD-R24_analysis.sas",
+  "source_blob_sha": "4f1059313730b49e1206d0593e66a1bf76b3aabd",
+  "source_commit": "a535d2d3f67e948802e21afd7d6384ad23baad36",
+  "notes": "PROC NPAR1WAY Wilcoxon/Kruskal-Wallis test comparing BMI-Z (antro_baz) across SSB-intake quartile (AvgSSBQ) from the sensitivity block of 05_BD-R24_analysis.sas -- one of nine such tests the original runs against dietBDperGIRL3, the fully merged analytic file produced by this repo's own 01-04 pipeline scripts. This bundle supplies a small inline dietBDperGIRL3 with the AvgSSBQ class variable and antro_baz. Call unmodified."
+}

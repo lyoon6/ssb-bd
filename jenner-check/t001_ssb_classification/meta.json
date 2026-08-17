@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_ssb_classification",
+  "source_file": "01_R24_setup.sas",
+  "source_blob_sha": "cf64e374789386a61cb6e69ae5c58464b4c5876d",
+  "source_commit": "a535d2d3f67e948802e21afd7d6384ad23baad36",
+  "notes": "Sugar-sweetened-beverage (SSB) food-group classification and per-day aggregation logic from section 3 of 01_R24_setup.sas, run unmodified against a small inline dietfile1 sample (the original imports two external files -- a 24hr dietary recall extract and a USDA food-group crosswalk -- neither of which ships in the repo). One line fixed: the second PROC MEANS VAR statement was missing SwYog_gsml even though the OUTPUT statement's SUM(SwYog_gsml)= references it -- an omission in the original script that errors under Jenner (and would error under real SAS 9.4 for the same reason: an OUTPUT statistic must reference a variable in the VAR list). Added SwYog_gsml to VAR to match the author's evident intent; no other logic changed."
+}

@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-08-17T11:35:00Z",
+  "_captured_run_id": "r_26417fce7b6b4eeb8a8ae458f484e9ae",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote bd2 (5 rows, 18 columns).",
+    "NOTE: Wrote bd3 (5 rows, 28 columns).",
+    "NOTE: Wrote bd4 (4 rows, 32 columns).",
+    "NOTE: Wrote bdfinal (4 rows, 16 columns).",
+    "NOTE: PROC PRINT completed: 4 observations printed, 16 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

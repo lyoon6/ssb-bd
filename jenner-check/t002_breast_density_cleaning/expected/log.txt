@@ -1,0 +1,68 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA bd2
+
+NOTE: Processing inline DATALINES (5 lines)
+
+NOTE: Read 5 rows from DATALINES.
+NOTE: Wrote bd2 (5 rows, 18 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+NOTE: PROC SQL 
+
+NOTE: PROC SQL statement used.
+NOTE: DATA bd2
+
+
+NOTE: Read 5 rows from bd2.
+NOTE: Wrote bd2 (5 rows, 19 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC CONTENTS data=bd2
+
+NOTE: PROC CONTENTS completed: 5 observations, 19 variables
+NOTE: DATA bd2a
+
+
+NOTE: Read 5 rows from bd2.
+NOTE: Wrote bd2a (5 rows, 19 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA bd3
+
+
+NOTE: Read 5 rows from bd2a.
+NOTE: Wrote bd3 (5 rows, 28 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+NOTE: DATA bd4
+
+
+NOTE: Read 5 rows from bd3.
+NOTE: Wrote bd4 (4 rows, 32 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+NOTE: PROC CONTENTS data=bd4
+
+NOTE: PROC CONTENTS completed: 4 observations, 32 variables
+NOTE: DATA bdfinal
+
+
+NOTE: Read 4 rows from bd4.
+NOTE: Wrote bdfinal (4 rows, 16 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=bdfinal
+
+NOTE: PROC PRINT completed: 4 observations printed, 16 variables

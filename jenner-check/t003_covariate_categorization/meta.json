@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_covariate_categorization",
+  "source_file": "03_Covar_setup.sas",
+  "source_blob_sha": "b97373389761ba7e6c486cc12d97b935fa4a6635",
+  "source_commit": "a535d2d3f67e948802e21afd7d6384ad23baad36",
+  "notes": "Covariate derivation logic from sections 3-4 of 03_Covar_setup.sas: age-at-visit, BMI-Z overweight/obese flags for the child, maternal BMI computed from height/weight, maternal-education grouping (including the catch-all 99 branch for missing/other codes), and daily-TV-hours categorization. The original merges eight external Stata/Excel extracts (prior-visit anthropometrics, mothers' menarche/birthday/education/size/DXA files) not present in the repo; this bundle starts from a small inline covars2 sample with the same columns, picking up right after the original's own final merge into covars2. Logic unmodified; sample includes one row with a missing educacion_madre value to exercise the educ_M=99 branch."
+}
