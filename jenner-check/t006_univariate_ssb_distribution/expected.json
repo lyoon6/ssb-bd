@@ -1,0 +1,12 @@
+{
+  "_captured_at": "2026-08-17T11:55:00Z",
+  "_captured_run_id": "r_ed1b2de4f0c4425a9955ea3997259df0",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote dietBDperGIRL2 (12 rows, 1 columns).",
+    "NOTE: PROC UNIVARIATE"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

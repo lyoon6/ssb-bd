@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_univariate_ssb_distribution",
+  "source_file": "04_BD-R24_readin.sas",
+  "source_blob_sha": "780016260b6dc3e9ccfda02cd2d05ee018d5fc68",
+  "source_commit": "a535d2d3f67e948802e21afd7d6384ad23baad36",
+  "notes": "PROC UNIVARIATE with histogram and INSET statistics for average daily SSB intake, from section 5 of 04_BD-R24_readin.sas. The original reads dietBDperGIRL2, the merged/quartile-ranked analytic file assembled earlier in the same script from this repo's diet, breast-density, and covariate pipeline outputs. This bundle supplies a small inline dietBDperGIRL2 with just the AvgSSB column the call reads. Logic and options unmodified."
+}

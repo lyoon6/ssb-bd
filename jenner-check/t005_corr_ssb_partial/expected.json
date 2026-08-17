@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-17T11:50:00Z",
+  "_captured_run_id": "r_e5196ba17e1045d0a8d5c23b6b297273",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote dietBDperGIRL3 (10 rows, 5 columns).",
+    "NOTE: PROC CORR data=dietBDperGIRL3",
+    "NOTE: PROC CORR ODS Graphics generated."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

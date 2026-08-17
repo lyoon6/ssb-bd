@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-08-17T11:30:00Z",
+  "_captured_run_id": "r_cb0232568e744ca684107d59a8bdae20",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote dietfile1 (12 rows, 8 columns).",
+    "NOTE: Wrote SSBs (12 rows, 26 columns).",
+    "NOTE: PROC CONTENTS completed: 12 observations, 26 variables",
+    "NOTE: Wrote avgSSBperDAY (6 rows, 25 columns).",
+    "NOTE: PROC PRINT completed: 6 observations printed, 25 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

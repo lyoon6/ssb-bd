@@ -1,0 +1,55 @@
+                                                The UNIVARIATE Procedure
+                                                   Variable:  AvgSSB
+
+                                                        Moments
+
+N                                 12    Sum Weights                       12
+Mean                      301.366667    Sum Observations         3616.400000
+Std Deviation             203.373205    Variance                41360.660606
+Skewness                    0.706841    Kurtosis                   -1.085549
+Uncorrected SS        1544829.680000    Corrected SS           454967.266667
+Coeff Variation            67.483643    Std Error Mean             58.708787
+
+           Basic Statistical Measures            
+
+Location              Variability                
+--------  ----------  -------------  ------------
+Mean      301.366667  Std Deviation    203.373205
+Median    227.650000  Variance       41360.660606
+Mode               .  Range            532.600000
+
+Quantiles (Definition 5)
+
+Quantile      Estimate
+----------  ----------
+0% Min       85.200000
+1%           85.200000
+5%           85.200000
+10%          95.700000
+25% Q1      130.250000
+50% Median  227.650000
+75% Q3      481.350000
+90%         610.000000
+95%         617.800000
+99%         617.800000
+100% Max    617.800000
+
+           Extreme Observations           
+
+       Lowest               Highest
+     Value       Obs       Value       Obs
+----------  --------  ----------  --------
+ 85.200000         3  330.800000        12
+ 95.700000         9  372.600000         7
+120.500000         1  590.100000         8
+140.000000         5  610.000000        10
+198.400000         6  617.800000         4
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  5.133246    Pr > |t|    0.0003
+                                    Sign           M         6    Pr >= |M|   0.0005
+                                    Signed Rank    S        39    Pr >= |S|   0.0005

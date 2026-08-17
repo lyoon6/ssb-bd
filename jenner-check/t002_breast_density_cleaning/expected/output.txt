@@ -1,0 +1,159 @@
+                                                   The FREQ Procedure
+
+                                    Cumulative    Cumulative
+tanner    Frequency    Percent     Frequency      Percent
+---------------------------------------------------------------
+4                 3     60.00            3        60.00
+5                 2     40.00            5       100.00
+Number of Girls
+---------------
+              5
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: bd2
+Observations:  5
+Variables:     19
+
+Variables (in alphabetical order):
+
+  #  Variable           Type    Len  Format  Label
+---  -----------------  ----  -----  ------  -----
+  1  child_id            Num      8          
+  2  date_birth          Num      8  DATE9.  
+  3  date_menarq_final   Num      8  DATE9.  
+  4  date_t45            Num      8  DATE9.  
+  5  dxa_m_lle_ba        Num      8          
+  6  dxa_m_lle_bd        Num      8          
+  7  dxa_m_lle_bv        Num      8          
+  8  dxa_m_lle_db        Num      8          
+  9  dxa_m_lrle_ba       Num      8          
+ 10  dxa_m_lrle_bd       Num      8          
+ 11  dxa_m_lrle_bv       Num      8          
+ 12  dxa_m_lrle_db       Num      8          
+ 13  dxa_m_rle_ba        Num      8          
+ 14  dxa_m_rle_bd        Num      8          
+ 15  dxa_m_rle_bv        Num      8          
+ 16  dxa_m_rle_db        Num      8          
+ 17  t45year             Num      8          
+ 18  tanner              Num      8          
+ 19  tcuerpo_aprobado    Num      8          
+
+-------------------------------------------------------------------------------
+
+                                                   The FREQ Procedure
+
+                                       Cumulative    Cumulative
+missingBD    Frequency    Percent     Frequency      Percent
+------------------------------------------------------------------
+0                    4     80.00            4        80.00
+1                    1     20.00            5       100.00
+
+                                Cumulative    Cumulative
+BD    Frequency    Percent     Frequency      Percent
+-----------------------------------------------------------
+1             4    100.00            4       100.00
+
+                                       Cumulative    Cumulative
+missingBV    Frequency    Percent     Frequency      Percent
+------------------------------------------------------------------
+0                    4     80.00            4        80.00
+1                    1     20.00            5       100.00
+
+                                Cumulative    Cumulative
+BV    Frequency    Percent     Frequency      Percent
+-----------------------------------------------------------
+1             4    100.00            4       100.00
+
+                                       Cumulative    Cumulative
+missingDB    Frequency    Percent     Frequency      Percent
+------------------------------------------------------------------
+0                    4     80.00            4        80.00
+1                    1     20.00            5       100.00
+
+                                Cumulative    Cumulative
+DB    Frequency    Percent     Frequency      Percent
+-----------------------------------------------------------
+1             4    100.00            4       100.00
+
+Table of tcuerpo_aprobado by menarche
+
+Frequency
+Percent
+Row Pct
+Col Pct
+
+tcuerpo_aprobado |         1 |      Total
+-----------------+-----------+-----------
+1                |         1 |          1
+                 |    100.00 |     100.00
+                 |    100.00 |     100.00
+                 |    100.00 |     100.00
+-----------------+-----------+-----------
+Total            |         1 |          1
+
+                                                  The MEANS Procedure
+
+ Variable           N   N Miss         Minimum            Mean          Median         Maximum
+ ---------------------------------------------------------------------------------------------
+ avg_aFGV           4        0      58.0000000      84.2875000      84.4750000     110.2000000
+ avg_perFGV         4        0      15.3500000      18.9750000      19.2750000      22.0000000
+ avg_TotVol         4        0     378.1500000     437.8875000     436.5500000     500.3000000
+ avg_TotArea        4        0     164.0000000     188.1500000     189.1000000     210.4000000
+ ---------------------------------------------------------------------------------------------
+
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: bd4
+Observations:  4
+Variables:     32
+
+Variables (in alphabetical order):
+
+  #  Variable           Type    Len  Format  Label
+---  -----------------  ----  -----  ------  -----
+  1  avg_aFGV            Num      8          
+  2  avg_perFGV          Num      8          
+  3  avg_TotArea         Num      8          
+  4  avg_TotVol          Num      8          
+  5  BD                  Num      8          
+  6  BV                  Num      8          
+  7  child_id            Num      8          
+  8  date_birth          Num      8  DATE9.  
+  9  date_menarq_final   Num      8  DATE9.  
+ 10  date_t45            Num      8  DATE9.  
+ 11  DB                  Num      8          
+ 12  dxa_m_lle_ba        Num      8          
+ 13  dxa_m_lle_bd        Num      8          
+ 14  dxa_m_lle_bv        Num      8          
+ 15  dxa_m_lle_db        Num      8          
+ 16  dxa_m_lrle_ba       Num      8          
+ 17  dxa_m_lrle_bd       Num      8          
+ 18  dxa_m_lrle_bv       Num      8          
+ 19  dxa_m_lrle_db       Num      8          
+ 20  dxa_m_rle_ba        Num      8          
+ 21  dxa_m_rle_bd        Num      8          
+ 22  dxa_m_rle_bv        Num      8          
+ 23  dxa_m_rle_db        Num      8          
+ 24  followup            Num      8          
+ 25  followup_mo         Num      8          
+ 26  menarche            Num      8          
+ 27  missingBD           Num      8          
+ 28  missingBV           Num      8          
+ 29  missingDB           Num      8          
+ 30  t45year             Num      8          
+ 31  tanner              Num      8          
+ 32  tcuerpo_aprobado    Num      8          
+
+-------------------------------------------------------------------------------
+
+
+  Obs  child_id  date_birth  date_menarq_final   date_t45  t45year  tcuerpo_aprobado  missingBD  missingBV  missingDB  menarche  BD  BV  DB  avg_aFGV  avg_perFGV  avg_TotVol
+-----  --------  ----------  -----------------  ---------  -------  ----------------  ---------  ---------  ---------  --------  --  --  --  --------  ----------  ----------
+    1       201   10JUL2001                  .  15JUN2014     2014                 1          0          0          0         .   1   1   1     74.65       18.05       412.9
+    2       202   02FEB2001          03JAN2013  22JUL2014     2014                 1          0          0          0         1   1   1   1      94.3        20.5       460.2
+    3       203   19MAR2002                  .  09AUG2014     2014                 1          0          0          0         .   1   1   1        58       15.35      378.15
+    4       205   25MAY2000                  .  12OCT2014     2014                 1          0          0          0         .   1   1   1     110.2          22       500.3

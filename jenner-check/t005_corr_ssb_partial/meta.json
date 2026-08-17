@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_corr_ssb_partial",
+  "source_file": "05_BD-R24_analysis.sas",
+  "source_blob_sha": "4f1059313730b49e1206d0593e66a1bf76b3aabd",
+  "source_commit": "a535d2d3f67e948802e21afd7d6384ad23baad36",
+  "notes": "SSB-vs-percent-fat partial correlation (adjusting for total calories) from section 2 of 05_BD-R24_analysis.sas -- both the plain and partial PROC CORR calls, showing the correlation dropping once calories are controlled for. The original reads dietBDperGIRL3, the fully merged analytic file produced by this repo's own 01-04 pipeline scripts. This bundle supplies a small inline dietBDperGIRL3 with the AvgSSB, AvgPerFat, AvgFat, and AvgCal columns the two calls read. Calls unmodified."
+}

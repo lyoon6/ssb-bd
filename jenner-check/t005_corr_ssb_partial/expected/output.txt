@@ -1,0 +1,42 @@
+                                 Correlation- SSB & Percent Fat (average daily intake)
+
+                    The CORR Procedure
+            2 Variables:    Total SSB (ml)   Calories from FAT (%)
+                    Simple Statistics
+Variable         N      Mean   Std Dev       Sum   Minimum   Maximum
+--------  --------  --------  --------  --------  --------  --------
+Total SSB (ml)               10  308.06000  222.20271  3080.60000  85.20000  617.80000
+Calories from FAT (%)        10   30.08000    3.16888   300.80000  25.40000   35.60000
+   Pearson Correlation Coefficients, N = 10
+          Prob > |r| under H0: Rho=0
+              AvgSSB  AvgPerFat
+--------  --------  --------
+AvgSSB     1.00000  -0.89379
+              .       0.0005
+AvgPerFat  -0.89379   1.00000
+            0.0005      .
+                  Correlation- SSB & Percent Fat (average daily intake), adjusting for total calories
+
+                    The CORR Procedure
+            2 Variables:    Total SSB (ml)   Calories from FAT (%)
+                    Simple Statistics
+Variable         N      Mean   Std Dev       Sum   Minimum   Maximum
+--------  --------  --------  --------  --------  --------  --------
+Total SSB (ml)               10  308.06000  222.20271  3080.60000  85.20000  617.80000
+Calories from FAT (%)        10   30.08000    3.16888   300.80000  25.40000   35.60000
+   Pearson Correlation Coefficients, N = 10
+          Prob > |r| under H0: Rho=0
+              AvgSSB  AvgPerFat
+--------  --------  --------
+AvgSSB     1.00000  -0.89379
+              .       0.0005
+AvgPerFat  -0.89379   1.00000
+            0.0005      .
+   Partial Correlation Coefficients (controlling for AvgCal), N = 10
+          Prob > |r| under H0: Rho=0
+              AvgSSB  AvgPerFat
+--------  --------  --------
+AvgSSB     1.00000  -0.06211
+              .       0.8739
+AvgPerFat  -0.06211   1.00000
+            0.8739      .

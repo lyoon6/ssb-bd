@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_genmod_ssb_breastdensity",
+  "source_file": "05_BD-R24_analysis.sas",
+  "source_blob_sha": "4f1059313730b49e1206d0593e66a1bf76b3aabd",
+  "source_commit": "a535d2d3f67e948802e21afd7d6384ad23baad36",
+  "notes": "The study's core statistical model from section 5 of 05_BD-R24_analysis.sas: PROC GENMOD regressing absolute breast fibroglandular volume (avg_aFGV) on sugar-sweetened-beverage-intake quartile (AvgSSBQ), adjusted for BMI-Z, age at visit, total calories, mother's education, and daily TV hours (MODEL 2 in the original, one of several adjustment sets fit in that section). The original reads dietBDperGIRL3, the fully merged analytic file produced by chaining scripts 01-04 of this repo's pipeline against several external raw-data imports, none of which are present here. This bundle supplies a small inline dietBDperGIRL3 with the same analysis columns so the exact CLASS/MODEL statement runs unmodified."
+}
